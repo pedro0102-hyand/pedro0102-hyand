@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # Olá, eu sou Pedro Júlio!
-### Cientista de Dados & Engenheiro de IA 
+### Profissional Júnior de Dados e Inteligência Artificial 
 
 <p align="left">
   <a href="https://linkedin.com/in/juliopedro21">
@@ -19,25 +19,29 @@
 
 ## 🚀 Sobre Mim
 
-Cientista de dados focado em construir soluções inteligentes, escaláveis e orientadas a dados.  
+Profissional júnior de dados e IA, formado em Ciência da Computação pela UFRRJ (2026), focado em construir soluções inteligentes, escaláveis e orientadas a dados.  
 Atuo na interseção entre desenvolvimento de software e ciência de dados, projetando sistemas robustos e pipelines de análise com foco em eficiência e performance.
 
 Tenho experiência com automação de documentos, extração e processamento de dados públicos, além da construção de aplicações orientadas a IA.
 
 ### 🎯 Atualmente
-- 🎓 Graduando em Ciência da Computação na UFRRJ com foco em Algoritmos e Ciência de Dados  
+- 🎓 Formado em Ciência da Computação pela UFRRJ (2026)
+- 💼 Buscando primeira oportunidade júnior em dados/IA — remoto (Brasil) ou Rio de Janeiro
+- 🧪 Experiência em IA aplicada: RAG/LLMs e NLP na Ígnea Geologia e Meio Ambiente e na PGE-RJ  
 - 🤖 Aprimorando minhas habilidades em modelos de Machine Learning (Regressão, Classificação e Clustering)  
 - ⚡ Desenvolvendo pipelines de IA Generativa otimizados para performance  
 ---
 
 ## 🌍 About Me
-Developer focused on building intelligent, scalable, and data-driven solutions.  
+Junior data and AI professional, Computer Science graduate from UFRRJ (2026), focused on building intelligent, scalable, and data-driven solutions.  
 I work at the intersection of software development and data science, designing robust systems and analytical pipelines with an emphasis on efficiency and performance.
 
 Experienced in document automation, public data extraction, and distributed systems architecture, with a strong focus on AI-driven applications.
 
 ### 🎯 Current Focus
-- 🎓 Undergrad at UFRRJ, focused on Algorithms and Data Science  
+- 🎓 Computer Science graduate, UFRRJ (2026)
+- 💼 Looking for a first junior role in data/AI — remote (Brazil) or Rio de Janeiro
+- 🧪 Applied AI experience: RAG/LLMs and NLP at Ígnea and PGE-RJ  
 - 🤖 Improving Machine Learning models (Regression, Classification, Clustering)  
 - ⚡ Building high-performance Generative AI pipelines  
 ---

@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # Olá, eu sou Pedro Júlio!
-### Cientista de Dados Júnior & Engenheiro de IA/ML Júnior 
+### Cientista de Dados Júnior & Engenheiro de Dados Júnior 
 
 <p align="left">
   <a href="https://linkedin.com/in/juliopedro21">
@@ -19,21 +19,21 @@
 
 ## 🚀 Sobre Mim
 
-Cientista de dados júnior e engenheiro de IA/ML júnior, formado em Ciência da Computação pela UFRRJ (2026), focado em construir soluções inteligentes, escaláveis e orientadas a dados.  
+Cientista de dados júnior e engenheiro de dados júnior, formado em Ciência da Computação pela UFRRJ (2026), focado em construir soluções inteligentes, escaláveis e orientadas a dados.  
 Atuo na interseção entre desenvolvimento de software e ciência de dados, projetando sistemas robustos e pipelines de análise com foco em eficiência e performance.
 
 Tenho experiência com automação de documentos, extração e processamento de dados públicos, além da construção de aplicações orientadas a IA.
 
 ### 🎯 Atualmente
 - 🎓 Formado em Ciência da Computação pela UFRRJ (2026)
-- 💼 Buscando primeira oportunidade júnior em dados/IA — remoto (Brasil) ou Rio de Janeiro
+- 💼 Buscando primeira oportunidade júnior em dados/IA — Rio de Janeiro
 - 🧪 Experiência em IA aplicada: RAG/LLMs e NLP na Ígnea Geologia e Meio Ambiente e na PGE-RJ  
 - 🤖 Aprimorando minhas habilidades em modelos de Machine Learning (Regressão, Classificação e Clustering)  
 - ⚡ Desenvolvendo pipelines de IA Generativa otimizados para performance  
 ---
 
 ## 🌍 About Me
-Junior data scientist and junior AI/ML engineer, Computer Science graduate from UFRRJ (2026), focused on building intelligent, scalable, and data-driven solutions.  
+Junior data scientist and junior data engineer, Computer Science graduate from UFRRJ (2026), focused on building intelligent, scalable, and data-driven solutions.  
 I work at the intersection of software development and data science, designing robust systems and analytical pipelines with an emphasis on efficiency and performance.
 
 Experienced in document automation, public data extraction, and distributed systems architecture, with a strong focus on AI-driven applications.
